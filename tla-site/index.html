@@ -1090,6 +1090,58 @@ section.block{padding:46px 0;position:relative}
 .pr-list .pr-no{color:var(--muted)}
 .pr-list .pr-no .pr-ck{background:rgba(255,255,255,.06);color:var(--muted)}
 .pr-choice-note{max-width:680px;margin:15px auto 0;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.6}
+
+/* Mobile and tablet: content determines card height, including both sides of flip cards. */
+@media(max-width:999px){
+  h1,h2,h3,p,.eyebrow,.pr-plan,.cf-role,.cf-t,.offer-back-kicker{overflow-wrap:anywhere}
+  h1,h2,h3{text-wrap:balance}
+  .wrap,.wrap-sm,.shead,.hero-stage-content,.stagne-hero-content{min-width:0}
+  .eyebrow{max-width:100%;letter-spacing:1.8px;line-height:1.6}
+  .eyebrow::before,.eyebrow::after{flex-shrink:0}
+  .hero-stage-content{padding:160px 22px 28px}
+  .hero-stage h1{font-size:clamp(26px,7vw,38px);line-height:1.12}
+  .hero-stage .hs-sub{font-size:14px;line-height:1.6}
+  .cf-inner{display:grid;min-height:0}
+  .cf-face{position:relative;inset:auto;grid-area:1 / 1;min-width:0}
+  .cf-front{flex-direction:column}
+  .cf-photo{width:100%;height:220px}
+  .cf-info{padding:24px}
+  .cf-name{flex-wrap:wrap;line-height:1.25}
+  .cf-line{font-size:14px;line-height:1.5;align-items:flex-start}
+  .cf-back{padding:28px 24px}
+  .cf-back p{font-size:14px;line-height:1.7}
+  .stagne-hero-content{padding:100px 20px 26px}
+  .stagne-title{font-size:clamp(25px,6.4vw,36px);line-height:1.2}
+  .stagne-card{padding:20px 18px;gap:12px;align-items:flex-start}
+  .sc-body h3{line-height:1.3;padding-right:16px}
+  .sc-body p{font-size:14px;line-height:1.6}
+  .stagne-frame.win .stagne-card:has(.sc-ic.photo){display:flex;flex-direction:column;overflow:hidden}
+  .stagne-frame.win .stagne-card:has(.sc-ic.photo) .sc-body,
+  .stagne-frame.win .stagne-card.flip .sc-body{padding:0}
+  .sc-ic.photo,.stagne-card.flip .sc-ic.photo{position:relative;inset:auto;transform:none;width:100%;height:160px;min-height:0}
+  .stagne-cta{flex-wrap:wrap}
+  .stagne-cta p{min-width:0;flex-basis:100%}
+  .recv-track{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding:16px 0;overflow:visible;touch-action:auto}
+  .offer-flip,.offer-flip.is-active{width:100%;max-width:none;height:auto;min-width:0;transform:none;opacity:1;filter:none}
+  .offer-flip-inner{display:grid;height:auto}
+  .offer-face{position:relative;inset:auto;grid-area:1 / 1;min-width:0}
+  .offer-front-media{height:190px}
+  .offer-front-body,.offer-back{padding:24px 22px}
+  .offer-front-body h3{font-size:22px;line-height:1.25}
+  .offer-front-body>p,.offer-list li{font-size:14px;line-height:1.65}
+  .offer-tap{margin-top:20px}
+  .recv-hint,.recv-dots{display:none}
+  .pr-card{padding:24px 20px}
+  .pr-head{flex-wrap:wrap;align-items:flex-start}
+  .pr-plan{line-height:1.6;flex:1 1 100%}
+  .pr-badge{white-space:normal;max-width:100%;line-height:1.5}
+  .pr-list li{align-items:flex-start;min-width:0;line-height:1.6}
+  .pr-ck,.pr-btn svg{flex-shrink:0}
+  .btn,.pr-btn{white-space:normal;min-width:0;text-align:center;line-height:1.5}
+  .faq-item.open .faq-a{max-height:none}
+  .foot{overflow-wrap:anywhere}
+}
+
 </style>
 <!-- GA4 + Google Consent Mode v2 : analytics refuse par defaut, charge uniquement apres consentement -->
 <script>
